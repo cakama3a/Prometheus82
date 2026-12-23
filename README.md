@@ -144,7 +144,7 @@ All parts can be printed in 3 passes in about 10 hours and 250 grams of plastic.
 
 ## Assembly Diagram
 The electrical schematic below shows the current Prometheus 82 hardware revision **v5.6** (not to be confused with the software revision). It includes the main control board, dual power architecture (PC USB-C 5V + PD Decoy Trigger 15V), flyback protection, and the off-board solenoid and sensor button connected via a 4-pin XH2.54 cable (which can be made according to the video instructions below).  
-![Prometheus 82 Electrical Schematic v5.6](Box_Papers/Prometheus82-v5.6-schematic.png)
+![Prometheus 82 Electrical Schematic v5.6](Box_Papers/Prometheus82-v5.6-blueprint.png)
 - Not comfortable reading technical schematics? A beginner-friendly visual wiring diagram is available for [Ko-Fi supporters](https://ko-fi.com/i/IE1E31N5NMT).
 
 ## Assembly Instructions (For DIY)
