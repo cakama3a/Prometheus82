@@ -148,7 +148,7 @@ The electrical schematic below shows the current Prometheus 82 hardware revision
 - Not comfortable reading technical schematics? A beginner-friendly visual wiring diagram is available for [Ko-Fi supporters](https://ko-fi.com/i/IA0K32CYOTI).
 
 ## Assembly Instructions (For DIY)
-1. Video: [Main board assembly](https://youtu.be/GRk6pmUU0J8) *(Slightly outdated — for general reference only; always follow the v5.6 schematic above)*
+1. Video: [Main board assembly](https://youtu.be/GRk6pmUU0J8) (Outdated, follow the v5.6 schematic above)
 2. Video: [Solenoid assembly](https://ko-fi.com/post/Prometheus-82-Assembling-solenoid-block-instructi-P5P41GFCHP) (Only available to ko-fi supporters for now)
 3. Video: [Solenoid assembly v2](https://youtu.be/f90D_e_PUD4) (For DIY Set Buyers)
 4. Video: [Cable assembly](https://youtu.be/LMggf17Mmno) (Optional, if not using a ready-made cable)
