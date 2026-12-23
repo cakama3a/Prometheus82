@@ -1,209 +1,223 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
-<rect width="1600" height="1000" fill="#FFFFFF"/>
-<rect x="20" y="20" width="1560" height="960" fill="none" stroke="#1E293B" stroke-width="2.4"/>
-<rect x="28" y="28" width="1544" height="944" fill="none" stroke="#1E293B" stroke-width="1.0"/>
-<rect x="55" y="60" width="395" height="560" rx="8" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="6,4"/>
-<text x="69" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="start">1. SOLENOID POWER (+15V RAIL)</text>
-<rect x="468" y="60" width="752" height="560" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6,4"/>
-<text x="482" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="start">2. MCU (USB 5V) &amp; SOLENOID / SENSOR DRIVER (ON-BOARD)</text>
-<rect x="1238" y="60" width="307" height="560" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4"/>
-<text x="1252" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="start">3. OFF-BOARD ACTUATOR &amp; SENSOR</text>
-<rect x="75" y="215" width="175" height="165" fill="#FFFBEB" stroke="#881337" stroke-width="2.6" rx="4"/>
-<text x="162.5" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0369A1" text-anchor="middle">U2</text>
-<text x="152.5" y="261" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">USB-C PD</text>
-<text x="152.5" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="middle">Decoy Trigger</text>
-<text x="152.5" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#B91C1C" text-anchor="middle">15V Output</text>
-<text x="152.5" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">(Min 20W PD)</text>
-<text x="242" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="end">VCC 1</text>
-<text x="242" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="end">GND 2</text>
-<path d="M 250 250 L 282 250" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 250 345 L 282 345" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 282 250 L 294 250 L 294 155 L 1126 155" fill="none" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 294 155 L 294 137" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 284 137 L 294 127 L 304 137" fill="none" stroke="#B91C1C" stroke-width="2.4" stroke-linejoin="round"/>
-<text x="294" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#B91C1C" text-anchor="middle">+15V</text>
-<path d="M 282 345 L 294 345 L 294 470 L 355 470" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 294 470 L 294 488" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="280" y1="488" x2="308" y2="488" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
-<line x1="285"  y1="494" x2="303"  y2="494" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
-<line x1="290"  y1="500" x2="298"  y2="500" stroke="#334155" stroke-width="2.0" stroke-linecap="round"/>
-<text x="294" y="516" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">GND</text>
-<path d="M 355 275 L 355 309" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 355 321 L 355 355" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="337" y1="309" x2="373" y2="309" stroke="#881337" stroke-width="3.2" stroke-linecap="round"/>
-<path d="M 337 325 Q 355 316 373 325" fill="none" stroke="#881337" stroke-width="3.2" stroke-linecap="round"/>
-<text x="341" y="301" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#B91C1C" text-anchor="middle">+</text>
-<text x="379" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="start">C1</text>
-<text x="379" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start">680µF</text>
-<text x="379" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="start">25V Polar.</text>
-<path d="M 355 155 L 355 275" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 355 355 L 355 470" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="355" cy="155" r="4.2" fill="#B91C1C"/>
-<rect x="486" y="255" width="88" height="92" fill="#FFF7ED" stroke="#D97706" stroke-width="2.2" rx="4"/>
-<text x="530.0" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#B45309" text-anchor="middle">PC USB-C</text>
-<text x="530.0" y="297" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="middle">5V Power</text>
-<text x="530.0" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="middle">&amp; Data</text>
-<text x="530.0" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">(On-board)</text>
-<path d="M 574 282 L 618 282" fill="none" stroke="#D97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="596" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706" text-anchor="middle">+5V</text>
-<path d="M 574 316 L 618 316" fill="none" stroke="#475569" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,3"/>
-<text x="596" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">D+/D-</text>
-<rect x="618" y="215" width="165" height="285" fill="#FFFBEB" stroke="#881337" stroke-width="2.6" rx="4"/>
-<text x="700.5" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0369A1" text-anchor="middle">U1</text>
-<text x="700.5" y="247" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">Arduino Nano</text>
-<text x="700.5" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">ATmega328P</text>
-<text x="626" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706" text-anchor="start">VBUS 5V</text>
-<text x="626" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="start">USB</text>
-<text x="775" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="end">D2 (PWM/Out)</text>
-<text x="793" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="start">25</text>
-<path d="M 783 340 L 808 340" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="775" y="419" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="end">D3 (Input)</text>
-<text x="793" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="start">24</text>
-<path d="M 783 415 L 808 415" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="775" y="469" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="end">GND</text>
-<text x="793" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="start">26</text>
-<path d="M 783 465 L 808 465" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="700.5" y="490" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">GND (Pin 13)</text>
-<path d="M 700.5 500 L 700.5 522" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 700.5 522 L 700.5 540" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="686.5" y1="540" x2="714.5" y2="540" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
-<line x1="691.5"  y1="546" x2="709.5"  y2="546" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
-<line x1="696.5"  y1="552" x2="704.5"  y2="552" stroke="#334155" stroke-width="2.0" stroke-linecap="round"/>
-<text x="700.5" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">GND</text>
-<path d="M 808 340 L 818 340" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 818 340 L 836 340" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 880 340 L 898 340" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="836" y="332" width="44" height="16" fill="#FFFBEB" stroke="#881337" stroke-width="2.4" rx="1"/>
-<text x="858" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="middle">R2</text>
-<text x="858" y="364" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">1kΩ</text>
-<path d="M 898 340 L 930 340" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="914" cy="340" r="4.2" fill="#0F766E"/>
-<path d="M 914 340 L 914 370" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 914 370 L 914 388" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 914 432 L 914 450" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="906" y="388" width="16" height="44" fill="#FFFBEB" stroke="#881337" stroke-width="2.4" rx="1"/>
-<text x="898" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="end">R1</text>
-<text x="898" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="end">10kΩ</text>
-<path d="M 914 450 L 914 475" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 914 475 L 914 493" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="900" y1="493" x2="928" y2="493" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
-<line x1="905"  y1="499" x2="923"  y2="499" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
-<line x1="910"  y1="505" x2="918"  y2="505" stroke="#334155" stroke-width="2.0" stroke-linecap="round"/>
-<text x="914" y="521" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">GND</text>
-<circle cx="979" cy="328" r="32" fill="#FFFBEB" stroke="#881337" stroke-width="2.0"/>
-<path d="M 930 340 L 963 340 L 963 312" fill="none" stroke="#881337" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="971" y1="310" x2="971" y2="320" stroke="#881337" stroke-width="2.8" stroke-linecap="round"/>
-<line x1="971" y1="324" x2="971" y2="334" stroke="#881337" stroke-width="2.8" stroke-linecap="round"/>
-<line x1="971" y1="338" x2="971" y2="348" stroke="#881337" stroke-width="2.8" stroke-linecap="round"/>
-<path d="M 971 315 L 991 315 L 991 283" fill="none" stroke="#881337" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 971 343 L 991 343 L 991 373" fill="none" stroke="#881337" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 971 329 L 991 329 L 991 343" fill="none" stroke="#881337" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon points="972,329 982,324 982,334" fill="#881337"/>
-<line x1="991" y1="315" x2="1001" y2="315" stroke="#881337" stroke-width="1.6"/>
-<line x1="991" y1="343" x2="1001" y2="343" stroke="#881337" stroke-width="1.6"/>
-<line x1="1001" y1="315" x2="1001" y2="343" stroke="#881337" stroke-width="1.6"/>
-<polygon points="1001,324 996,332 1006,332" fill="#881337"/>
-<line x1="996" y1="324" x2="1006" y2="324" stroke="#881337" stroke-width="1.8"/>
-<text x="937" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="middle">1 G</text>
-<text x="999" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="start">2 D</text>
-<text x="999" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="start">3 S</text>
-<text x="1015" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="start">Q1</text>
-<text x="1015" y="337" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start">IRLB8721</text>
-<text x="1015" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="start">N-Ch MOSFET</text>
-<path d="M 991 373 L 991 400" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 991 400 L 991 418" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="977" y1="418" x2="1005" y2="418" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
-<line x1="982"  y1="424" x2="1000"  y2="424" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
-<line x1="987"  y1="430" x2="995"  y2="430" stroke="#334155" stroke-width="2.0" stroke-linecap="round"/>
-<text x="991" y="446" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">GND</text>
-<path d="M 991 283 L 991 255 L 1126 255" fill="none" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1038" y="247" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F766E" text-anchor="middle">SOLENOID_N</text>
-<path d="M 1092 173 L 1092 194" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1092 216 L 1092 237" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon points="1092,194 1080,216 1104,216" fill="#FFFBEB" stroke="#881337" stroke-width="2.3" stroke-linejoin="round"/>
-<path d="M 1078 189 L 1080 194 L 1104 194 L 1106 199" fill="none" stroke="#881337" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1108" y="193" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">K</text>
-<text x="1108" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">A</text>
-<text x="1074" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="end">D1</text>
-<text x="1074" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1E293B" text-anchor="end">P6KE18A</text>
-<text x="1074" y="227" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#475569" text-anchor="end">Flyback TVS</text>
-<path d="M 1092 155 L 1092 173" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1092 237 L 1092 255" fill="none" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="1092" cy="155" r="4.2" fill="#B91C1C"/>
-<circle cx="1092" cy="255" r="4.2" fill="#0F766E"/>
-<path d="M 808 415 L 836 415 L 836 560 L 935 560" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 935 560 L 953 560" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 997 560 L 1015 560" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="953" y="552" width="44" height="16" fill="#FFFBEB" stroke="#881337" stroke-width="2.4" rx="1"/>
-<text x="975" y="544" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="middle">R3</text>
-<text x="975" y="584" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">1kΩ</text>
-<path d="M 1015 560 L 1098 560 L 1098 345 L 1126 345" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1056" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F766E" text-anchor="middle">BTN_SIG</text>
-<path d="M 808 465 L 808 595 L 1112 595 L 1112 435 L 1126 435" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="1126" y="125" width="76" height="340" fill="#FFFBEB" stroke="#881337" stroke-width="2.6" rx="4"/>
-<text x="1164.0" y="113" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0369A1" text-anchor="middle">J1</text>
-<text x="1164.0" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B" text-anchor="middle">XH2.54-4P</text>
-<text x="1164.0" y="501" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">(Clip ↑ Nano)</text>
-<circle cx="1140" cy="155" r="4.5" fill="#FFFFFF" stroke="#881337" stroke-width="2.2"/>
-<text x="1151" y="159" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">1 +15V</text>
-<path d="M 1202 155 L 1285 155" fill="none" stroke="#B91C1C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
-<circle cx="1140" cy="255" r="4.5" fill="#FFFFFF" stroke="#881337" stroke-width="2.2"/>
-<text x="1151" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">2 SOL-</text>
-<path d="M 1202 255 L 1285 255" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
-<circle cx="1140" cy="345" r="4.5" fill="#FFFFFF" stroke="#881337" stroke-width="2.2"/>
-<text x="1151" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">3 BTN</text>
-<path d="M 1202 345 L 1285 345" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
-<circle cx="1140" cy="435" r="4.5" fill="#FFFFFF" stroke="#881337" stroke-width="2.2"/>
-<text x="1151" y="439" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">4 GND</text>
-<path d="M 1202 435 L 1285 435" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
-<path d="M 1285 155 L 1345 155 L 1345 160" fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1285 255 L 1345 255 L 1345 250" fill="none" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1345 160 L 1345 181" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1345 229 L 1345 250" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1345 181 A 6 6 0 0 1 1345 193 A 6 6 0 0 1 1345 205 A 6 6 0 0 1 1345 217 A 6 6 0 0 1 1345 229 " fill="none" stroke="#881337" stroke-width="2.6" stroke-linecap="round"/>
-<line x1="1335" y1="183" x2="1335" y2="227" stroke="#881337" stroke-width="2.0"/>
-<line x1="1331" y1="183" x2="1331" y2="227" stroke="#881337" stroke-width="2.0"/>
-<text x="1363" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="start">L1</text>
-<text x="1363" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start">Solenoid</text>
-<text x="1363" y="229" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="start">TAU-0530T (12V)</text>
-<path d="M 1285 345 L 1345 345 L 1345 355" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1285 435 L 1345 435 L 1345 425" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1345 355 L 1345 376" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1345 404 L 1345 425" fill="none" stroke="#881337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="1345" cy="376" r="3.2" fill="#FFFFFF" stroke="#881337" stroke-width="2.2"/>
-<circle cx="1345" cy="404" r="3.2" fill="#FFFFFF" stroke="#881337" stroke-width="2.2"/>
-<line x1="1345" y1="401" x2="1333" y2="378" stroke="#881337" stroke-width="2.4" stroke-linecap="round"/>
-<line x1="1329" y1="390" x2="1339" y2="390" stroke="#881337" stroke-width="1.8" stroke-dasharray="3,2"/>
-<line x1="1329" y1="382" x2="1329" y2="398" stroke="#881337" stroke-width="2.4" stroke-linecap="round"/>
-<text x="1361" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369A1" text-anchor="start">SW1</text>
-<text x="1361" y="399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start">Sensor Switch</text>
-<text x="1361" y="414" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="start">Kailh Mute NO</text>
-<rect x="55" y="655" width="900" height="295" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
-<text x="75" y="685" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">DESIGN NOTES &amp; COMPONENT SPECIFICATIONS</text>
-<text x="75" y="718" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#334155" text-anchor="start">1. Dual Power Architecture: Arduino Nano (U1) is powered via PC USB-C (5V); Solenoid rail (+15V) is supplied by USB-C PD Decoy Trigger (U2, ≥20W).</text>
-<text x="75" y="749" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#334155" text-anchor="start">2. Bulk Capacitance: C1 (680µF / 25V) delivers high-current solenoid turn-on pulses (~2.4A) and absorbs flyback energy returned to the +15V rail.</text>
-<text x="75" y="780" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#334155" text-anchor="start">3. Flyback Protection: D1 (P6KE18A) is placed across the solenoid (+15V ↔ SOL-) to clamp inductive turn-off spikes and protect Q1 (IRLB8721).</text>
-<text x="75" y="811" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#334155" text-anchor="start">4. Low-Side MOSFET Driver: Q1 (logic-level N-Ch MOSFET) is switched by Arduino D2 via R2 (1kΩ gate resistor); R1 (10kΩ) holds Q1 OFF at reset.</text>
-<text x="75" y="842" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#334155" text-anchor="start">5. Contact Sensor Input: SW1 (Kailh Mute NO switch) pulls Arduino D3 (INPUT_PULLUP) to GND via R3 (1kΩ series protection resistor).</text>
-<text x="75" y="873" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#334155" text-anchor="start">6. Common Ground: Solenoid Power GND (U2, C1, Q1 Source, R1) and MCU Logic GND (U1 Pin 13 &amp; Pin 26) share a common ground reference.</text>
-<text x="75" y="904" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#334155" text-anchor="start">7. PCB Spec (v5.6): 2-layer FR-4 1.6mm, 1 oz Cu, 40×60mm. Power traces = 1.3 mm; Signal traces = 0.5 mm; 100% THT assembly.</text>
-<rect x="980" y="655" width="565" height="295" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
-<line x1="980" y1="750" x2="1545" y2="750" stroke="#1E293B" stroke-width="1.5"/>
-<line x1="980" y1="820" x2="1545" y2="820" stroke="#1E293B" stroke-width="1.5"/>
-<line x1="980" y1="885" x2="1545" y2="885" stroke="#1E293B" stroke-width="1.5"/>
-<line x1="1265" y1="750" x2="1265" y2="950" stroke="#1E293B" stroke-width="1.5"/>
-<text x="1000" y="691" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="start">PROJECT / DEVICE</text>
-<text x="1000" y="727" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A" text-anchor="start">PROMETHEUS 82 — Input Latency Tester</text>
-<text x="1000" y="775" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">DOCUMENT TYPE</text>
-<text x="1000" y="803" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Electrical Schematic</text>
-<text x="1285" y="775" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">PCB REVISION</text>
-<text x="1285" y="803" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0369A1" text-anchor="start">v5.6 (Custom 40×60 mm THT)</text>
-<text x="1000" y="843" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">AUTHOR / WEBSITE</text>
-<text x="1000" y="869" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0F172A" text-anchor="start">Gamepadla.com (John Punch)</text>
-<text x="1285" y="843" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">LICENSE</text>
-<text x="1285" y="869" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A" text-anchor="start">Commercial Use Requires License</text>
-<text x="1000" y="909" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">STANDARD</text>
-<text x="1000" y="934" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start">IEEE / IEC Schematic Symbols</text>
-<text x="1285" y="909" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">SHEET</text>
-<text x="1285" y="934" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start">1 of 1   (Verified against PCB v5.6)</text>
+<defs>
+  <radialGradient id="bpGrad" cx="50%" cy="40%" r="75%">
+    <stop offset="0%" stop-color="#112949"/>
+    <stop offset="100%" stop-color="#081426"/>
+  </radialGradient>
+  <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E3A5F" stroke-width="0.6" opacity="0.45"/>
+  </pattern>
+  <pattern id="majorGrid" width="100" height="100" patternUnits="userSpaceOnUse">
+    <rect width="100" height="100" fill="url(#smallGrid)"/>
+    <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#284F80" stroke-width="1.0" opacity="0.55"/>
+  </pattern>
+</defs>
+<rect width="1600" height="1000" fill="url(#bpGrad)"/>
+<rect x="28" y="28" width="1544" height="944" fill="url(#majorGrid)"/>
+<rect x="20" y="20" width="1560" height="960" fill="none" stroke="#60A5FA" stroke-width="2.2" opacity="0.85"/>
+<rect x="28" y="28" width="1544" height="944" fill="none" stroke="#60A5FA" stroke-width="1.0" opacity="0.5"/>
+<rect x="55" y="60" width="395" height="560" rx="8" fill="#0E223D" fill-opacity="0.55" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="69" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" text-anchor="start">1. SOLENOID POWER (+15V RAIL)</text>
+<rect x="468" y="60" width="752" height="560" rx="8" fill="#0E223D" fill-opacity="0.55" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="482" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" text-anchor="start">2. MCU (USB 5V) &amp; SOLENOID / SENSOR DRIVER (ON-BOARD)</text>
+<rect x="1238" y="60" width="307" height="560" rx="8" fill="#0E223D" fill-opacity="0.55" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="1252" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" text-anchor="start">3. OFF-BOARD ACTUATOR &amp; SENSOR</text>
+<rect x="75" y="215" width="175" height="165" fill="#122947" stroke="#E2E8F0" stroke-width="2.4" rx="4"/>
+<text x="162.5" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8" text-anchor="middle">U2</text>
+<text x="152.5" y="261" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">USB-C PD</text>
+<text x="152.5" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC" text-anchor="middle">Decoy Trigger</text>
+<text x="152.5" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#F87171" text-anchor="middle">15V Output</text>
+<text x="152.5" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="middle">(Min 20W PD)</text>
+<text x="242" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" text-anchor="end">VCC 1</text>
+<text x="242" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" text-anchor="end">GND 2</text>
+<path d="M 250 250 L 282 250" fill="none" stroke="#F87171" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 250 345 L 282 345" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 282 250 L 294 250 L 294 155 L 1126 155" fill="none" stroke="#F87171" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 294 155 L 294 137" fill="none" stroke="#F87171" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 284 137 L 294 127 L 304 137" fill="none" stroke="#F87171" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="294" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#F87171" text-anchor="middle">+15V</text>
+<path d="M 282 345 L 294 345 L 294 470 L 355 470" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 294 470 L 294 488" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="280" y1="488" x2="308" y2="488" stroke="#94A3B8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="285"  y1="494" x2="303"  y2="494" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="290"  y1="500" x2="298"  y2="500" stroke="#94A3B8" stroke-width="2.0" stroke-linecap="round"/>
+<text x="294" y="516" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">GND</text>
+<path d="M 355 275 L 355 309" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 355 321 L 355 355" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="337" y1="309" x2="373" y2="309" stroke="#E2E8F0" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M 337 325 Q 355 316 373 325" fill="none" stroke="#E2E8F0" stroke-width="3.2" stroke-linecap="round"/>
+<text x="341" y="301" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#F87171" text-anchor="middle">+</text>
+<text x="379" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="start">C1</text>
+<text x="379" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="start">680µF</text>
+<text x="379" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="start">25V Polar.</text>
+<path d="M 355 155 L 355 275" fill="none" stroke="#F87171" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 355 355 L 355 470" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="355" cy="155" r="4.4" fill="#F87171"/>
+<rect x="486" y="255" width="88" height="92" fill="#1E293B" stroke="#FBBF24" stroke-width="2.2" rx="4"/>
+<text x="530.0" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FBBF24" text-anchor="middle">PC USB-C</text>
+<text x="530.0" y="297" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#F8FAFC" text-anchor="middle">5V Power</text>
+<text x="530.0" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#F8FAFC" text-anchor="middle">&amp; Data</text>
+<text x="530.0" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" text-anchor="middle">(On-board)</text>
+<path d="M 574 282 L 618 282" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FBBF24" text-anchor="middle">+5V</text>
+<path d="M 574 316 L 618 316" fill="none" stroke="#94A3B8" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,3"/>
+<text x="596" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" text-anchor="middle">D+/D-</text>
+<rect x="618" y="215" width="165" height="285" fill="#122947" stroke="#E2E8F0" stroke-width="2.4" rx="4"/>
+<text x="700.5" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8" text-anchor="middle">U1</text>
+<text x="700.5" y="247" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="middle">Arduino Nano</text>
+<text x="700.5" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">ATmega328P</text>
+<text x="626" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FBBF24" text-anchor="start">VBUS 5V</text>
+<text x="626" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="start">USB</text>
+<text x="775" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="end">D2 (PWM/Out)</text>
+<text x="793" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="start">25</text>
+<path d="M 783 340 L 808 340" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="775" y="419" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="end">D3 (Input)</text>
+<text x="793" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="start">24</text>
+<path d="M 783 415 L 808 415" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="775" y="469" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="end">GND</text>
+<text x="793" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="start">26</text>
+<path d="M 783 465 L 808 465" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700.5" y="490" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC" text-anchor="middle">GND (Pin 13)</text>
+<path d="M 700.5 500 L 700.5 522" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 700.5 522 L 700.5 540" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="686.5" y1="540" x2="714.5" y2="540" stroke="#94A3B8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="691.5"  y1="546" x2="709.5"  y2="546" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="696.5"  y1="552" x2="704.5"  y2="552" stroke="#94A3B8" stroke-width="2.0" stroke-linecap="round"/>
+<text x="700.5" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">GND</text>
+<path d="M 808 340 L 818 340" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 818 340 L 836 340" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 880 340 L 898 340" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="836" y="332" width="44" height="16" fill="#122947" stroke="#E2E8F0" stroke-width="2.4" rx="1.5"/>
+<text x="858" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="middle">R2</text>
+<text x="858" y="364" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="middle">1kΩ</text>
+<path d="M 898 340 L 930 340" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="914" cy="340" r="4.4" fill="#2DD4BF"/>
+<path d="M 914 340 L 914 370" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 914 370 L 914 388" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 914 432 L 914 450" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="906" y="388" width="16" height="44" fill="#122947" stroke="#E2E8F0" stroke-width="2.4" rx="1.5"/>
+<text x="898" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="end">R1</text>
+<text x="898" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="end">10kΩ</text>
+<path d="M 914 450 L 914 475" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 914 475 L 914 493" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="900" y1="493" x2="928" y2="493" stroke="#94A3B8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="905"  y1="499" x2="923"  y2="499" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="910"  y1="505" x2="918"  y2="505" stroke="#94A3B8" stroke-width="2.0" stroke-linecap="round"/>
+<text x="914" y="521" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">GND</text>
+<circle cx="979" cy="328" r="32" fill="#122947" stroke="#E2E8F0" stroke-width="2.0"/>
+<path d="M 930 340 L 963 340 L 963 312" fill="none" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="971" y1="310" x2="971" y2="320" stroke="#E2E8F0" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="971" y1="324" x2="971" y2="334" stroke="#E2E8F0" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="971" y1="338" x2="971" y2="348" stroke="#E2E8F0" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M 971 315 L 991 315 L 991 283" fill="none" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 971 343 L 991 343 L 991 373" fill="none" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 971 329 L 991 329 L 991 343" fill="none" stroke="#E2E8F0" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="972,329 982,324 982,334" fill="#E2E8F0"/>
+<line x1="991" y1="315" x2="1001" y2="315" stroke="#E2E8F0" stroke-width="1.6"/>
+<line x1="991" y1="343" x2="1001" y2="343" stroke="#E2E8F0" stroke-width="1.6"/>
+<line x1="1001" y1="315" x2="1001" y2="343" stroke="#E2E8F0" stroke-width="1.6"/>
+<polygon points="1001,324 996,332 1006,332" fill="#E2E8F0"/>
+<line x1="996" y1="324" x2="1006" y2="324" stroke="#E2E8F0" stroke-width="1.8"/>
+<text x="937" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="middle">1 G</text>
+<text x="999" y="295" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="start">2 D</text>
+<text x="999" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="start">3 S</text>
+<text x="1015" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="start">Q1</text>
+<text x="1015" y="337" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="start">IRLB8721</text>
+<text x="1015" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="start">N-Ch MOSFET</text>
+<path d="M 991 373 L 991 400" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 991 400 L 991 418" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="977" y1="418" x2="1005" y2="418" stroke="#94A3B8" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="982"  y1="424" x2="1000"  y2="424" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="987"  y1="430" x2="995"  y2="430" stroke="#94A3B8" stroke-width="2.0" stroke-linecap="round"/>
+<text x="991" y="446" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">GND</text>
+<path d="M 991 283 L 991 255 L 1126 255" fill="none" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1038" y="247" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#2DD4BF" text-anchor="middle">SOLENOID_N</text>
+<path d="M 1092 173 L 1092 194" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1092 216 L 1092 237" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1092,194 1080,216 1104,216" fill="#122947" stroke="#E2E8F0" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M 1078 189 L 1080 194 L 1104 194 L 1106 199" fill="none" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1108" y="193" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">K</text>
+<text x="1108" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">A</text>
+<text x="1074" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="end">D1</text>
+<text x="1074" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#F1F5F9" text-anchor="end">P6KE18A</text>
+<text x="1074" y="227" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">Flyback TVS</text>
+<path d="M 1092 155 L 1092 173" fill="none" stroke="#F87171" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1092 237 L 1092 255" fill="none" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1092" cy="155" r="4.4" fill="#F87171"/>
+<circle cx="1092" cy="255" r="4.4" fill="#2DD4BF"/>
+<path d="M 808 415 L 836 415 L 836 560 L 935 560" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 935 560 L 953 560" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 997 560 L 1015 560" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="953" y="552" width="44" height="16" fill="#122947" stroke="#E2E8F0" stroke-width="2.4" rx="1.5"/>
+<text x="975" y="544" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="middle">R3</text>
+<text x="975" y="584" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="middle">1kΩ</text>
+<path d="M 1015 560 L 1098 560 L 1098 345 L 1126 345" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1056" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#2DD4BF" text-anchor="middle">BTN_SIG</text>
+<path d="M 808 465 L 808 595 L 1112 595 L 1112 435 L 1126 435" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1126" y="125" width="76" height="340" fill="#122947" stroke="#E2E8F0" stroke-width="2.4" rx="4"/>
+<text x="1164.0" y="113" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8" text-anchor="middle">J1</text>
+<text x="1164.0" y="485" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9" text-anchor="middle">XH2.54-4P</text>
+<text x="1164.0" y="501" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="middle">(Clip ↑ Nano)</text>
+<circle cx="1140" cy="155" r="4.5" fill="#0B192C" stroke="#E2E8F0" stroke-width="2.2"/>
+<text x="1151" y="159" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="start">1 +15V</text>
+<path d="M 1202 155 L 1285 155" fill="none" stroke="#F87171" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
+<circle cx="1140" cy="255" r="4.5" fill="#0B192C" stroke="#E2E8F0" stroke-width="2.2"/>
+<text x="1151" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="start">2 SOL-</text>
+<path d="M 1202 255 L 1285 255" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
+<circle cx="1140" cy="345" r="4.5" fill="#0B192C" stroke="#E2E8F0" stroke-width="2.2"/>
+<text x="1151" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="start">3 BTN</text>
+<path d="M 1202 345 L 1285 345" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
+<circle cx="1140" cy="435" r="4.5" fill="#0B192C" stroke="#E2E8F0" stroke-width="2.2"/>
+<text x="1151" y="439" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="start">4 GND</text>
+<path d="M 1202 435 L 1285 435" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
+<path d="M 1285 155 L 1345 155 L 1345 160" fill="none" stroke="#F87171" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1285 255 L 1345 255 L 1345 250" fill="none" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1345 160 L 1345 181" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1345 229 L 1345 250" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1345 181 A 6 6 0 0 1 1345 193 A 6 6 0 0 1 1345 205 A 6 6 0 0 1 1345 217 A 6 6 0 0 1 1345 229 " fill="none" stroke="#E2E8F0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1335" y1="183" x2="1335" y2="227" stroke="#E2E8F0" stroke-width="2.0"/>
+<line x1="1331" y1="183" x2="1331" y2="227" stroke="#E2E8F0" stroke-width="2.0"/>
+<text x="1363" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="start">L1</text>
+<text x="1363" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="start">Solenoid</text>
+<text x="1363" y="229" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="start">TAU-0530T (12V)</text>
+<path d="M 1285 345 L 1345 345 L 1345 355" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1285 435 L 1345 435 L 1345 425" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1345 355 L 1345 376" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1345 404 L 1345 425" fill="none" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1345" cy="376" r="3.4" fill="#0B192C" stroke="#E2E8F0" stroke-width="2.2"/>
+<circle cx="1345" cy="404" r="3.4" fill="#0B192C" stroke="#E2E8F0" stroke-width="2.2"/>
+<line x1="1345" y1="401" x2="1333" y2="378" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1329" y1="390" x2="1339" y2="390" stroke="#E2E8F0" stroke-width="1.8" stroke-dasharray="3,2"/>
+<line x1="1329" y1="382" x2="1329" y2="398" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1361" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="start">SW1</text>
+<text x="1361" y="399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="start">Sensor Switch</text>
+<text x="1361" y="414" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="start">Kailh Mute NO</text>
+<rect x="55" y="655" width="900" height="295" rx="6" fill="#0E223D" fill-opacity="0.8" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.5"/>
+<text x="75" y="685" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8" text-anchor="start">DESIGN NOTES &amp; COMPONENT SPECIFICATIONS</text>
+<text x="75" y="718" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#CBD5E1" text-anchor="start">1. Dual Power Architecture: Arduino Nano (U1) is powered via PC USB-C (5V); Solenoid rail (+15V) is supplied by USB-C PD Decoy Trigger (U2, ≥20W).</text>
+<text x="75" y="749" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#CBD5E1" text-anchor="start">2. Bulk Capacitance: C1 (680µF / 25V) delivers high-current solenoid turn-on pulses (~2.4A) and absorbs flyback energy returned to the +15V rail.</text>
+<text x="75" y="780" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#CBD5E1" text-anchor="start">3. Flyback Protection: D1 (P6KE18A) is placed across the solenoid (+15V ↔ SOL-) to clamp inductive turn-off spikes and protect Q1 (IRLB8721).</text>
+<text x="75" y="811" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#CBD5E1" text-anchor="start">4. Low-Side MOSFET Driver: Q1 (logic-level N-Ch MOSFET) is switched by Arduino D2 via R2 (1kΩ gate resistor); R1 (10kΩ) holds Q1 OFF at reset.</text>
+<text x="75" y="842" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#CBD5E1" text-anchor="start">5. Contact Sensor Input: SW1 (Kailh Mute NO switch) pulls Arduino D3 (INPUT_PULLUP) to GND via R3 (1kΩ series protection resistor).</text>
+<text x="75" y="873" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#CBD5E1" text-anchor="start">6. Common Ground: Solenoid Power GND (U2, C1, Q1 Source, R1) and MCU Logic GND (U1 Pin 13 &amp; Pin 26) share a common ground reference.</text>
+<text x="75" y="904" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="500" fill="#CBD5E1" text-anchor="start">7. PCB Spec (v5.6): 2-layer FR-4 1.6mm, 1 oz Cu, 40×60mm. Power traces = 1.3 mm; Signal traces = 0.5 mm; 100% THT assembly.</text>
+<rect x="980" y="655" width="565" height="295" fill="#0D203A" fill-opacity="0.92" stroke="#60A5FA" stroke-width="2.0"/>
+<line x1="980" y1="750" x2="1545" y2="750" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.3"/>
+<line x1="980" y1="820" x2="1545" y2="820" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.3"/>
+<line x1="980" y1="885" x2="1545" y2="885" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.3"/>
+<line x1="1265" y1="750" x2="1265" y2="950" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="1000" y="691" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="start">PROJECT / DEVICE</text>
+<text x="1000" y="727" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#F8FAFC" text-anchor="start">PROMETHEUS 82 — Input Latency Tester</text>
+<text x="1000" y="775" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">DOCUMENT TYPE</text>
+<text x="1000" y="803" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="start">Electrical Schematic</text>
+<text x="1285" y="775" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">PCB REVISION</text>
+<text x="1285" y="803" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#38BDF8" text-anchor="start">v5.6 (Custom 40×60 mm THT)</text>
+<text x="1000" y="843" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">AUTHOR / WEBSITE</text>
+<text x="1000" y="869" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC" text-anchor="start">Gamepadla.com (John Punch)</text>
+<text x="1285" y="843" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">LICENSE</text>
+<text x="1285" y="869" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC" text-anchor="start">Commercial Use Requires License</text>
+<text x="1000" y="909" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">STANDARD</text>
+<text x="1000" y="934" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#94A3B8" text-anchor="start">IEEE / IEC Schematic Symbols</text>
+<text x="1285" y="909" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7DD3FC" text-anchor="start">SHEET</text>
+<text x="1285" y="934" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#94A3B8" text-anchor="start">1 of 1   (Verified against PCB v5.6)</text>
 </svg>
