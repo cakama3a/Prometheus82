@@ -143,8 +143,8 @@ All parts can be printed in 3 passes in about 10 hours and 250 grams of plastic.
 ![photo-collage png](https://github.com/user-attachments/assets/7bed604b-53cf-4254-9142-979886f6fa6e)
 
 ## Assembly Diagram
-The diagrams show the schematic of the current Prometheus 82 tester assembly of revision 1.0.4 (not to be confused with the program revision). The blueprint also adds a solenoid and a sensor button, and the diagram exactly reflects the device on the photo. The solenoid and the sensor button are connected via a separate power cable, which can be made according to the video instructions below.  
-![photo-collage png (2)](https://github.com/user-attachments/assets/727d81b4-aca1-4deb-8ebc-2ac8486cb9eb)
+The electrical schematic below shows the current Prometheus 82 hardware revision **v5.6** (not to be confused with the software revision). It includes the main control board, dual power architecture (PC USB-C 5V + PD Decoy Trigger 15V), flyback protection, and the off-board solenoid and sensor button connected via a 4-pin XH2.54 cable (which can be made according to the video instructions below).  
+![Prometheus 82 Electrical Schematic v5.6](Box_Papers/Prometheus82-v5.6-schematic.png)
 - There is also an alternative build scheme (newer and more optimized) [for Ko-Fi supporters](https://ko-fi.com/i/IE1E31N5NMT)
 
 ## Assembly Instructions (For DIY)
