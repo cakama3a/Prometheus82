@@ -187,7 +187,7 @@ if %ERRORLEVEL% equ 2 (
     exit /b 0
 )
 
-call :Log "Signing EXE with YubiKey (a prompt for your PIN will appear)..."
+call :Log "Signing EXE with YubiKey. A prompt for your PIN will appear..."
 powershell -ExecutionPolicy Bypass -Command "$now = Get-Date; $cert = Get-ChildItem -Path Cert:\CurrentUser\My -CodeSigningCert | Where-Object { $_.Subject -like '*Ivan Panchenko*' -and $_.HasPrivateKey -and $_.NotBefore -le $now -and $_.NotAfter -gt $now } | Sort-Object NotAfter -Descending | Select-Object -First 1; Set-AuthenticodeSignature -FilePath '%SCRIPT_DIR%\%APP_NAME%_PyInstaller\%APP_NAME%.exe' -Certificate $cert -TimestampServer 'http://timestamp.digicert.com'" >> "%LOG_FILE%" 2>&1
 
 if %ERRORLEVEL% neq 0 (

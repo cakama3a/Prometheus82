@@ -1167,8 +1167,10 @@ class LatencyTester:
                         self.stick_axes = [axis]
                     return True
             return False
+        joystick_id = getattr(self.joystick, "get_instance_id", self.joystick.get_id)()
         for event in pygame.event.get():
-            if event.type == JOYAXISMOTION and event.joy == self.joystick.get_id():
+            event_id = getattr(event, "instance_id", getattr(event, "joy", None))
+            if event.type == JOYAXISMOTION and event_id == joystick_id:
                 axis = event.axis
                 val = event.value
                 if abs(val) > STICK_THRESHOLD:
